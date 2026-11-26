@@ -4,12 +4,15 @@
     background-color: white;
 }
 
-.card-salle-phares {
+.card {
     display: flex;
     flex-direction: column;
+    justify-content: center;
+
 }
 
-.titre-salle {
+img .titre-salle {
     display: flex;
     flex-direction: row;
+    justify-content: space-around;
 }
