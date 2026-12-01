@@ -4,15 +4,46 @@
     background-color: white;
 }
 
+.top-section-card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px;
+
+}
+
+.titre-salle {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+
+.bottom-card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+
 .card {
     display: flex;
     flex-direction: column;
     justify-content: center;
-
+    width: 90vw;
+    border: 2px solid blue;
+    margin: 30px;
 }
 
 img .titre-salle {
     display: flex;
     flex-direction: row;
     justify-content: space-around;
+
+}
+
+.card-salle-phares img {
+    object-fit: cover;
 }
