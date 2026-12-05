@@ -4,39 +4,3 @@
     background-color: white;
 }
 
-.top-section-card {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding: 30px;
-
-}
-
-.titre-salle {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    padding: 10px;
-}
-
-.text {}
-
-.card {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    width: 30vw;
-    border: 2px solid blue;
-    margin: 20px;
-}
-
-img .titre-salle {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-
-}
-
-.card-salle-phares img {
-    object-fit: cover;
-}
