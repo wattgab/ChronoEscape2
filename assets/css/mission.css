@@ -1,0 +1,41 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 5px;
+    padding: 22px 12px;
+    text-align: center;
+    font-size: 2rem;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        #14142b url("images/hero.jpg") center / cover;
+}
+
+.footer-left {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-right {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-mid {
+    display: flex;
+    flex-direction: column;
+}
+
+footer h2 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
