@@ -4,3 +4,24 @@
     background-color: white;
 }
 
+.salle {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* au survol : la card se soulève et le halo s'anime */
+.salle:hover {
+    transform: translateY(-2.33vw);
+    animation: halo 2.5s ease-in-out infinite;
+}
+
+@keyframes halo {
+
+    0%,
+    100% {
+        box-shadow: 0 0 1.16vw var(--halo);
+    }
+
+    50% {
+        box-shadow: 0 0 5.81vw 1.4vw var(--halo);
+    }
+}
