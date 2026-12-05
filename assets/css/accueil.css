@@ -1,0 +1,7 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+footer{
+    background-image: linear-gradient(rgba(5, 5, 15, 0.35)) url(/assets/image/images/);
+}
