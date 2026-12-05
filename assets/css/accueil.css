@@ -26,7 +26,14 @@ button {
     padding: 4px 8px;
     border-radius: 20px;
 }
-.titre-salle{
+
+.titre-salle {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.bottom-card {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
