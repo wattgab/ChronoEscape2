@@ -21,8 +21,17 @@ button {
     border-radius: 20px;
 }
 
-.purple {
+#purple {
     --halo: #7b3cff;
-    border: 0.7vw solid #3d1a8f;
+    border: 1px solid #3d1a8f;
+    border-radius: 8px;
     background: linear-gradient(#4a2a7a, #9b6cf0);
+}
+
+#blue {
+    --halo: #5cd6f5;
+    border: 1px solid #4f9fb5;
+    border-radius: 8pxvw;
+    padding: 4px;
+    background: linear-gradient(#32606e, #5cb8d0);
 }
