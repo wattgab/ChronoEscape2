@@ -11,6 +11,11 @@
     padding-bottom: 10px;
 }
 
+.card {
+    padding: 30px 30px 20px;
+    margin: 60px;
+}
+
 button {
     background: #3d1a8f;
     width: fit-content;
@@ -21,18 +26,24 @@ button {
     padding: 4px 8px;
     border-radius: 20px;
 }
-
+.titre-salle{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+bottom-card
 #purple {
     --halo: #7b3cff;
     border: 1px solid #3d1a8f;
     border-radius: 8px;
+    padding: 4px;
     background: linear-gradient(#4a2a7a, #9b6cf0);
 }
 
 #blue {
     --halo: #5cd6f5;
     border: 1px solid #4f9fb5;
-    border-radius: 8pxvw;
+    border-radius: 8px;
     padding: 4px;
     background: linear-gradient(#32606e, #5cb8d0);
 }
@@ -45,7 +56,7 @@ button {
 }
 
 .card .image {
-    height: 35vw;
+    height: 18vw;
 }
 
 /*animation sur les cards*/
