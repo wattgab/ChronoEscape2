@@ -47,8 +47,9 @@ button {
 .card .image {
     height: 35vw;
 }
+
 /*animation sur les cards*/
-.salle:hover {
+.card:hover {
     transform: translateY(-2.33vw);
     animation: halo 2.5s ease-in-out infinite;
 }
