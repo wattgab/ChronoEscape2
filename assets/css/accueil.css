@@ -10,3 +10,13 @@
     justify-content: space-between;
     padding-bottom: 10px;
 }
+
+button {
+    background: #3d1a8f;
+    color: white;
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 20px;
+}
