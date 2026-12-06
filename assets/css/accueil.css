@@ -1,6 +1,16 @@
 .section-card-avis {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 5vw 3vw;
+    gap: 20px 12px;
     padding: 20px 12px;
+}
+
+.card-avis {
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+    padding: 8px 12px 14px;
+    color: white;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #8a1fc4, #c04cf0, #9a25d0);
 }
