@@ -3,8 +3,8 @@
     margin: 0;
 }
 
-.hero {
-    height: 76.74vw;
+header {
+    height: 76;
     padding: 40px 8px;
     background: #14142b;
     background-image: url(/assets/image/images/stargazer.jpg);
@@ -16,6 +16,26 @@
     gap: 9px;
 }
 
+.presentation-site {
+    padding: 32px 16px;
+    background-color: #14142b;
+}
+
+.presentation-site p {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 20px;
+    color: white;
+    font-size: 15px;
+    line-height: 1.7;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid #4f9fb5;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(92, 214, 245, 0.25);
+}
+
+
 .logo {
     font-size: 16px;
 }
@@ -25,6 +45,8 @@ h1 {
     padding: 4px 20px;
     background: rgba(255, 255, 255, 0.12);
     border-radius: 4px;
+    display: flex;
+    justify-content: center;
 }
 
 nav {
@@ -142,6 +164,7 @@ footer p {
     flex-direction: row;
     justify-content: space-between;
     padding-bottom: 10px;
+    margin-left: 20px;
 }
 
 .image {
@@ -237,10 +260,14 @@ button {
     }
 }
 
+footer h2 {
+    color: white;
+}
+
 @media all and (max-width: 576px) {
 
 
-    .hero {
+    header {
         height: auto;
         min-height: 60vw;
         padding: 20px 12px;
@@ -329,7 +356,6 @@ button {
         font-size: 13px;
     }
 
-    /* ----- missions : 1 card par ligne ----- */
     .nos-salles {
         display: grid;
         grid-template-columns: minmax(0, 1fr);
@@ -348,7 +374,6 @@ button {
         font-size: 13px;
     }
 
-    /* ----- avis : 2 par ligne ----- */
     .section-card-avis {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 16px 12px;
@@ -364,12 +389,12 @@ button {
     }
 
     .card-avis-top img {
-        width: 20px;
+        width: 5vw;
     }
 
     .card-avis>img {
         width: 50%;
-        max-width: 120px;
+        max-width: 30vw;
     }
 
     .card-avis>p {
