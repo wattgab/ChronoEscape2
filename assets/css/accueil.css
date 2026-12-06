@@ -1,3 +1,47 @@
+.section-card-avis {
+    display: grid;
+    grid-template-columns: repeat(2, 30vw);
+    gap: 20px 12px;
+    padding: 20px 12px;
+    justify-content: center;
+}
+
+.card-avis-top p {
+    font-size: 18px;
+}
+
+.card-avis {
+    display: flex;
+    flex-direction: column;
+    gap: 2vw;
+    padding: 8px 12px 14px;
+    color: white;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #8a1fc4, #c04cf0, #9a25d0);
+}
+
+.card-avis-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 4px;
+    font-weight: bold;
+}
+
+.card-avis-top img {
+    width: 1vw;
+}
+
+.card-avis>img {
+    width: 12vw;
+    padding-bottom: 8px;
+    border-bottom: 1px solid white;
+}
+
+.card-avis>p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
 * {
     padding: 0;
     margin: 0;
