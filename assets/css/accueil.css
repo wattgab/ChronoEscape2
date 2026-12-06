@@ -7,7 +7,7 @@ body {
     background-color: black;
 }
 
-.card-salles-phares {
+.section-card {
     display: flex;
     justify-content: center;
 }
@@ -52,6 +52,7 @@ button {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    padding-bottom: 10px;
 }
 
 .text {
@@ -62,6 +63,7 @@ button {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    padding-top: 10px;
 }
 
 #purple {
