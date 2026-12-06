@@ -1,0 +1,113 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.section-card {
+    display: flex;
+    justify-content: center;
+}
+
+.top-section-card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+
+.image {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.card {
+    flex: 1;
+    max-width: 35vw;
+    margin: 60px;
+    padding: 4px;
+    color: white;
+    border: 1px solid var(--bordure);
+    border-radius: 8px;
+    background: linear-gradient(var(--fond-haut), var(--fond-bas));
+    transition: transform 0.3s ease;
+}
+
+button {
+    background: #3d1a8f;
+    width: fit-content;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 20px;
+}
+
+.titre-salle {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+
+.text {
+    color: white;
+}
+
+.bottom-card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+
+#purple {
+    --halo: #7b3cff;
+    border: 1px solid #3d1a8f;
+    border-radius: 8px;
+    padding: 4px;
+    background: linear-gradient(#4a2a7a, #9b6cf0);
+}
+
+#blue {
+    --halo: #5cd6f5;
+    border: 1px solid #4f9fb5;
+    border-radius: 8px;
+    padding: 4px;
+    background: linear-gradient(#32606e, #5cb8d0);
+}
+
+.description {
+    text-align: center;
+    font-size: 2rem;
+    line-height: 1.5;
+    padding: 20px 4px;
+}
+
+.card .image {
+    height: 18vw;
+    object-fit: cover;
+}
+
+/*animation sur les cards*/
+.card:hover {
+    transform: translateY(-2.33vw);
+    animation: halo 2.5s ease-in-out infinite;
+}
+
+@keyframes halo {
+
+    0%,
+    100% {
+        box-shadow: 0 0 1.16vw var(--halo);
+    }
+
+    50% {
+        box-shadow: 0 0 5.81vw 1.4vw var(--halo);
+    }
+}
