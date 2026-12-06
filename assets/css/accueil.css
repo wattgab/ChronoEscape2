@@ -1,8 +1,13 @@
 .section-card-avis {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, 30vw);
     gap: 20px 12px;
     padding: 20px 12px;
+    justify-content: center;
+}
+
+.card-avis-top p {
+    font-size: 18px;
 }
 
 .card-avis {
@@ -24,5 +29,17 @@
 }
 
 .card-avis-top img {
-    width: 5vw;
+    width: 1vw;
+}
+
+.card-avis>img {
+    width: 12vw;
+    padding-bottom: 8px;
+    border-bottom: 1px solid white;
+}
+
+.card-avis>p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
 }
