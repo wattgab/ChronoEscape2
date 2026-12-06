@@ -14,3 +14,11 @@
     border-radius: 14px;
     background: linear-gradient(135deg, #8a1fc4, #c04cf0, #9a25d0);
 }
+
+.card-avis-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 4px;
+    font-weight: bold;
+}
