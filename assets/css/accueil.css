@@ -7,6 +7,11 @@ body {
     background-color: black;
 }
 
+.card-salles-phares {
+    display: flex;
+    justify-content: center;
+}
+
 .top-section-card {
     display: flex;
     flex-direction: row;
@@ -21,10 +26,15 @@ body {
 }
 
 .card {
-    padding: 40px 40px 30px;
+    flex: 1;
+    max-width: 35vw;
     margin: 60px;
-    background: linear-gradient(#4a2a7a, #9b6cf0);
-    max-width: 50vw;
+    padding: 4px;
+    color: white;
+    border: 1px solid var(--bordure);
+    border-radius: 8px;
+    background: linear-gradient(var(--fond-haut), var(--fond-bas));
+    transition: transform 0.3s ease;
 }
 
 button {
@@ -79,6 +89,7 @@ button {
 
 .card .image {
     height: 18vw;
+    object-fit: cover;
 }
 
 /*animation sur les cards*/
