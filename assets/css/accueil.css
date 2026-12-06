@@ -236,3 +236,155 @@ button {
         box-shadow: 0 0 5.81vw 1.4vw var(--halo);
     }
 }
+
+@media all and (max-width: 576px) {
+
+
+    .hero {
+        height: auto;
+        min-height: 60vw;
+        padding: 20px 12px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .haut {
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 20px;
+        padding: 4px 16px;
+    }
+
+    nav {
+        margin: 24px 0 0;
+        padding: 12px 0;
+        border-radius: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .section-card {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        padding: 24px 16px;
+    }
+
+    .card {
+        flex: none;
+        width: 100%;
+        max-width: 520px;
+        margin: 0;
+    }
+
+    .card .image,
+    .card .img {
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+
+    .top-section-card,
+    .titre-salle {
+        align-items: center;
+        gap: 8px;
+        padding: 10px 8px;
+        font-size: 14px;
+    }
+
+    .titre-salle p {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .titre-salle img {
+        width: 20px;
+    }
+
+    .description {
+        padding: 16px 8px;
+        font-size: 14px;
+    }
+
+    .bottom-card {
+        align-items: center;
+        padding: 10px 8px;
+        font-size: 14px;
+    }
+
+    .bottom-card img {
+        height: 22px;
+        width: auto;
+    }
+
+    button {
+        font-size: 13px;
+    }
+
+    /* ----- missions : 1 card par ligne ----- */
+    .nos-salles {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+        padding: 24px 16px;
+    }
+
+    .nos-salles .card {
+        max-width: none;
+    }
+
+    .mid-card {
+        display: flex;
+        justify-content: space-between;
+        padding: 0 8px 8px;
+        font-size: 13px;
+    }
+
+    /* ----- avis : 2 par ligne ----- */
+    .section-card-avis {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px 12px;
+        padding: 20px 12px;
+    }
+
+    .card-avis {
+        gap: 8px;
+    }
+
+    .card-avis-top p {
+        font-size: 13px;
+    }
+
+    .card-avis-top img {
+        width: 20px;
+    }
+
+    .card-avis>img {
+        width: 50%;
+        max-width: 120px;
+    }
+
+    .card-avis>p {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    /* ----- pied de page ----- */
+    footer {
+        padding: 20px 12px;
+        font-size: 12px;
+    }
+
+    footer h2 {
+        font-size: 15px;
+        margin-bottom: 10px;
+    }
+}
