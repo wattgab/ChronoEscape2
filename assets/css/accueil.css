@@ -13,7 +13,9 @@ header {
 .haut {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 9px;
+    color: white;
 }
 
 .presentation-site {
@@ -22,7 +24,7 @@ header {
 }
 
 .presentation-site p {
-    max-width: 760px;
+    max-width: 60vw;
     margin: 0 auto;
     padding: 20px;
     color: white;
@@ -73,8 +75,9 @@ main {
     display: grid;
     grid-template-columns: repeat(2, 30vw);
     gap: 20px 12px;
-    padding: 20px 12px;
+    padding: 50px;
     justify-content: center;
+
 }
 
 .card-avis-top p {
